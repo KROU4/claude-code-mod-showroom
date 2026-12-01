@@ -12,6 +12,9 @@
     "prompt.*"
   ],
   "calls": [
+    "$.clock.after",
+    "$.clock.every",
+    "$.clock.now",
     "$.config.list",
     "$.config.set",
     "$.fs.read",
@@ -48,6 +51,7 @@
     "cc-stretch.ask",
     "cc-stretch.busy",
     "cc-stretch.groups",
+    "cc-stretch.growing",
     "cc-stretch.guide",
     "cc-stretch.lettering",
     "cc-stretch.look",
