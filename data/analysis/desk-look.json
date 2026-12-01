@@ -49,6 +49,7 @@
     "$.fs.exists",
     "$.fs.list",
     "$.fs.read",
+    "$.fs.remove",
     "$.fs.stat",
     "$.fs.write",
     "$.process.run",
@@ -58,8 +59,7 @@
     "$.session.cwd",
     "$.session.id",
     "$.session.info",
-    "$.session.machine",
-    "$.session.messages"
+    "$.session.machine"
   ],
   "gating": [
     {
