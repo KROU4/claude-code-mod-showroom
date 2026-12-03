@@ -13,6 +13,7 @@
     "session.compact",
     "turn.step",
     "turn.complete",
+    "session.end",
     "ui.render{component=Pane, requestId=claudeopticon}"
   ],
   "calls": [
@@ -21,10 +22,9 @@
     "$.clock.every",
     "$.clock.now",
     "$.command.register",
+    "$.env.get",
     "$.fs.exists",
-    "$.fs.list",
-    "$.fs.read",
-    "$.fs.stat"
+    "$.fs.list"
   ],
   "gating": [
     {

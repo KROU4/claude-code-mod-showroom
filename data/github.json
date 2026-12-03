@@ -26,7 +26,7 @@
   },
   "CircularBlox/Clarity": {
     "marketplaceName": "clarity",
-    "pushedAt": "2026-11-30T19:24:39Z",
+    "pushedAt": "2026-12-02T02:50:30Z",
     "stars": 3
   },
   "Coolkidlab-Yin/agent-mobile-control": {
@@ -60,7 +60,7 @@
   "HeyCubit/effortless": {
     "marketplaceName": "effortless",
     "pushedAt": "2026-10-23T14:30:11Z",
-    "stars": 367
+    "stars": 372
   },
   "Jh-jaehyuk/plan-checklist": {
     "marketplaceName": "plan-checklist",
@@ -77,8 +77,8 @@
   },
   "KyongSik-Yoon/cc-desktop-mod": {
     "marketplaceName": "cc-desktop-mod",
-    "pushedAt": "2026-11-30T23:58:18Z",
-    "stars": 13
+    "pushedAt": "2026-12-03T01:14:13Z",
+    "stars": 14
   },
   "MDmubarak786/claude-mods": {
     "marketplaceName": "modhub",
@@ -91,7 +91,7 @@
   },
   "Marceux-Croix/Claudeopticon": {
     "marketplaceName": "claudeopticon",
-    "pushedAt": "2026-11-30T19:09:31Z",
+    "pushedAt": "2026-12-02T00:56:37Z",
     "stars": 1
   },
   "MatsuriMW/outline-sidebar": {
@@ -101,7 +101,7 @@
   },
   "MikeGT4/agent-tree": {
     "marketplaceName": "agent-tree",
-    "pushedAt": "2026-12-01T16:38:16Z",
+    "pushedAt": "2026-12-02T09:43:14Z",
     "stars": 27
   },
   "MitchMedeiros/veneer": {
@@ -122,7 +122,7 @@
   "NahumLitvin/prismantis": {
     "marketplaceName": "prismantis",
     "pushedAt": "2026-12-01T08:23:53Z",
-    "stars": 531
+    "stars": 534
   },
   "NathanAB/statusline-anywhere": {
     "marketplaceName": "statusline-anywhere",
@@ -152,7 +152,7 @@
   "Shuffzord/RoadRaven": {
     "marketplaceName": "roadraven",
     "pushedAt": "2026-10-26T18:27:20Z",
-    "stars": 10
+    "stars": 11
   },
   "SimakovIgor/pixel-buddy": {
     "marketplaceName": "simakovigor",
@@ -161,18 +161,18 @@
   },
   "Singh-AP/awesome-claude-mods": {
     "marketplaceName": "awesome-claude-mods",
-    "pushedAt": "2026-11-30T17:14:44Z",
+    "pushedAt": "2026-12-02T00:12:16Z",
     "stars": 6
   },
   "StanislavKozachenko/claude-mods": {
     "marketplaceName": "claude-mods",
-    "pushedAt": "2026-11-26T03:08:26Z",
+    "pushedAt": "2026-12-02T03:08:43Z",
     "stars": 0
   },
   "SummerRiversound/review-inbox": {
     "marketplaceName": "review-inbox",
-    "pushedAt": "2026-12-01T03:46:53Z",
-    "stars": 9
+    "pushedAt": "2026-12-02T03:47:34Z",
+    "stars": 10
   },
   "Sureffi/drawer": {
     "pushedAt": "2026-10-18T11:41:59Z",
@@ -180,12 +180,12 @@
   },
   "T-AI-Labs/claude-code-mods": {
     "marketplaceName": "T-AI-Labs",
-    "pushedAt": "2026-11-22T15:03:19Z",
+    "pushedAt": "2026-12-02T19:16:20Z",
     "stars": 6
   },
   "UtsavBalar1231/oh-my-claudeagent": {
     "marketplaceName": "omca",
-    "pushedAt": "2026-12-01T15:38:49Z",
+    "pushedAt": "2026-12-02T08:42:40Z",
     "stars": 3
   },
   "VaitaR/claude-code-beacon": {
@@ -196,12 +196,12 @@
   "YeonwooSung/my-claude-code-mods": {
     "marketplaceName": "my-claude-code-mods",
     "pushedAt": "2026-11-27T11:08:42Z",
-    "stars": 773
+    "stars": 774
   },
   "alexgreensh/token-optimizer": {
     "marketplaceName": "alexgreensh-token-optimizer",
-    "pushedAt": "2026-12-01T18:25:12Z",
-    "stars": 3219
+    "pushedAt": "2026-12-02T13:00:04Z",
+    "stars": 3233
   },
   "algonormative/subagents-plus": {
     "marketplaceName": "subagents-plus",
@@ -214,12 +214,12 @@
   },
   "anthropics/claude-code-playground": {
     "pushedAt": "2026-11-30T23:58:12Z",
-    "stars": 1452
+    "stars": 1489
   },
   "anthropics/claude-plugins-community": {
     "marketplaceName": "claude-community",
-    "pushedAt": "2026-11-23T07:01:02Z",
-    "stars": 4977
+    "pushedAt": "2026-12-02T20:18:24Z",
+    "stars": 4981
   },
   "arasovic/claude-code-mods": {
     "pushedAt": "2026-11-30T00:19:53Z",
@@ -227,7 +227,7 @@
   },
   "arturogarrido/claudinho": {
     "marketplaceName": "claudinho",
-    "pushedAt": "2026-12-01T19:06:02Z",
+    "pushedAt": "2026-12-02T18:51:03Z",
     "stars": 38
   },
   "benjaminb10/encore-mods": {
@@ -243,7 +243,7 @@
   "cablate/ctx-handoff-mod": {
     "marketplaceName": "ctx-handoff-mod",
     "pushedAt": "2026-11-22T19:38:46Z",
-    "stars": 135
+    "stars": 136
   },
   "calmtiger86/oh-my-toolbelt": {
     "marketplaceName": "oh-my-toolbelt",
@@ -272,8 +272,8 @@
   },
   "data-goblin/claude-code-filetree": {
     "marketplaceName": "claude-code-filetree",
-    "pushedAt": "2026-12-01T12:46:25Z",
-    "stars": 506
+    "pushedAt": "2026-12-02T13:29:22Z",
+    "stars": 515
   },
   "delexw/miod": {
     "marketplaceName": "miod",
@@ -320,7 +320,7 @@
   },
   "gaius-codius/ostrakon": {
     "marketplaceName": "ostrakon",
-    "pushedAt": "2026-12-01T20:01:14Z",
+    "pushedAt": "2026-12-02T10:07:12Z",
     "stars": 3
   },
   "gravityXX/aside": {
@@ -341,7 +341,7 @@
   "hamzafer/claude-code-mods": {
     "marketplaceName": "claude-code-mods",
     "pushedAt": "2026-11-25T20:52:00Z",
-    "stars": 524
+    "stars": 532
   },
   "hashswingingslasher/model-hint": {
     "marketplaceName": "model-hint",
@@ -351,7 +351,7 @@
   "hellosverre/claude-skins": {
     "marketplaceName": "hellosverre-mods",
     "pushedAt": "2026-11-22T18:26:55Z",
-    "stars": 344
+    "stars": 349
   },
   "hellosverre/mod-store": {
     "marketplaceName": "mod-store",
@@ -369,7 +369,7 @@
   "iamumeransari/claude-show-your-work": {
     "marketplaceName": "iamumeransari",
     "pushedAt": "2026-11-24T09:08:33Z",
-    "stars": 322
+    "stars": 329
   },
   "ice-lfernandes/claude-code-mods": {
     "marketplaceName": "lfernandes-mods",
@@ -402,7 +402,7 @@
   },
   "kajidog/cc-mods-tts": {
     "marketplaceName": "cc-mods-tts",
-    "pushedAt": "2026-11-11T12:37:40Z",
+    "pushedAt": "2026-12-02T02:50:20Z",
     "stars": 0
   },
   "karanb192/time-blame": {
@@ -416,8 +416,8 @@
     "stars": 0
   },
   "kunchenguid/firstmate": {
-    "pushedAt": "2026-11-30T23:18:03Z",
-    "stars": 9241
+    "pushedAt": "2026-12-02T23:14:56Z",
+    "stars": 9270
   },
   "kushalBanda/claude-tldr": {
     "marketplaceName": "claude-tldr",
@@ -452,7 +452,7 @@
   "midudev/better-claude": {
     "marketplaceName": "better-claude",
     "pushedAt": "2026-11-24T18:14:43Z",
-    "stars": 299
+    "stars": 303
   },
   "mksadoughi/standby": {
     "marketplaceName": "standby",
@@ -467,11 +467,11 @@
   "muctebadikmen/claude-code-araclari": {
     "marketplaceName": "muctebadikmen",
     "pushedAt": "2026-11-29T14:31:24Z",
-    "stars": 7
+    "stars": 8
   },
   "natsukium/claude-code-figures-plugin": {
     "marketplaceName": "figures",
-    "pushedAt": "2026-12-01T09:01:51Z",
+    "pushedAt": "2026-12-02T02:32:34Z",
     "stars": 15
   },
   "neteye-platform/cc-split-diff-view": {
@@ -506,7 +506,7 @@
   },
   "pro-vi/cc-stretch": {
     "marketplaceName": "cc-stretch",
-    "pushedAt": "2026-12-01T12:10:42Z",
+    "pushedAt": "2026-12-02T04:44:14Z",
     "stars": 440
   },
   "qorvyx/burn-baby-burn": {
@@ -527,7 +527,7 @@
   "razorback16/cc-intelligent-ui": {
     "marketplaceName": "razorback16",
     "pushedAt": "2026-11-04T18:33:29Z",
-    "stars": 175
+    "stars": 180
   },
   "rbartoli/agent-usage-guard": {
     "marketplaceName": "agent-usage-guard",
@@ -562,11 +562,11 @@
   "scasella/claude-flightdeck": {
     "marketplaceName": "claude-flightdeck",
     "pushedAt": "2026-11-19T00:45:25Z",
-    "stars": 363
+    "stars": 367
   },
   "sergeiwallace/beads-ui": {
     "marketplaceName": "beads-ui",
-    "pushedAt": "2026-12-01T20:06:15Z",
+    "pushedAt": "2026-12-02T00:43:42Z",
     "stars": 0
   },
   "sergios-tech/code-display": {
@@ -586,7 +586,7 @@
   },
   "synaptik-app/synaptik": {
     "marketplaceName": "synaptik-app",
-    "pushedAt": "2026-12-01T21:02:54Z",
+    "pushedAt": "2026-12-02T19:59:15Z",
     "stars": 2
   },
   "talbarina/claude-editor-context": {
@@ -610,12 +610,12 @@
     "stars": 0
   },
   "timoncool/givememod": {
-    "pushedAt": "2026-12-01T21:02:34Z",
+    "pushedAt": "2026-12-03T02:15:35Z",
     "stars": 9
   },
   "timoncool/slapbox": {
     "marketplaceName": "slapbox",
-    "pushedAt": "2026-12-01T01:48:00Z",
+    "pushedAt": "2026-12-01T21:12:12Z",
     "stars": 2
   },
   "tzafrir/whats-agent-doing": {

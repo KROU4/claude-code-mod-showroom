@@ -2221,7 +2221,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[TTS](https://krou4.github.io/claude-code-mod-showroom/#/mod/tts)** — Reads Claude's replies aloud as they stream, through VOICEVOX, Irodori-TTS or any command. <sub>draws: slash command, pane, status line, toast · by @kajidog · external</sub>
+- **[TTS](https://krou4.github.io/claude-code-mod-showroom/#/mod/tts)** — Reads Claude's replies aloud as they stream, through VOICEVOX, Irodori-TTS or any command. <sub>draws: slash command · by @kajidog · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
