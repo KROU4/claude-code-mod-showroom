@@ -1,63 +1,8 @@
 {
-  "ok": true,
-  "hooks": [
-    "engine.create",
-    "session.start",
-    "session.end",
-    "classic.SessionStart{source=clear|resume|fork}",
-    "command.run{command=tts}",
-    "ui.render{component=Pane, requestId=tts-picker}",
-    "prompt.submit",
-    "prompt.compose",
-    "turn.start",
-    "turn.complete",
-    "ui.render{component=Placed}",
-    "tool.call",
-    "classic.PermissionRequest",
-    "turn.step"
-  ],
-  "calls": [
-    "$.audio.play",
-    "$.clock.after",
-    "$.clock.now",
-    "$.command.register",
-    "$.config.set",
-    "$.env.get",
-    "$.http.fetch",
-    "$.process.run",
-    "$.process.spawn",
-    "$.session.cwd",
-    "$.session.messages",
-    "$.state.get",
-    "$.state.set",
-    "$.store.get",
-    "$.store.set",
-    "$.ui.close",
-    "$.ui.log",
-    "$.ui.open",
-    "$.ui.place",
-    "$.ui.resolve",
-    "$.ui.status",
-    "$.ui.toast"
-  ],
-  "gating": [
-    {
-      "hook": "classic.SessionStart{source=clear|resume|fork}",
-      "hasCatch": true
-    },
-    {
-      "hook": "prompt.submit",
-      "hasCatch": true
-    },
-    {
-      "hook": "tool.call",
-      "hasCatch": true
-    },
-    {
-      "hook": "classic.PermissionRequest",
-      "hasCatch": true
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "tts.answers",
     "tts.audioDirectory",
@@ -66,9 +11,12 @@
     "tts.picker",
     "tts.speech"
   ],
-  "errors": [],
+  "errors": [
+    "modules../register.tsx: mod-PEohuG: /tmp/mod-PEohuG/hooks/register.tsx, compiled line 978 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+  ],
   "warnings": [
-    "modules../register.tsx: on ui.render{component=Placed}: no component is named Placed, so it never runs"
+    "plugins[0] plugin.json → engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
+    "engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep."
   ],
   "validatedWith": "2.1.302"
 }

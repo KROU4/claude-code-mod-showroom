@@ -2221,7 +2221,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[TTS](https://krou4.github.io/claude-code-mod-showroom/#/mod/tts)** — Читает ответы Claude вслух по предложению прямо во время вывода через VOICEVOX, Irodori-TTS или команду. <sub>рисует: слеш-команда, панель, строка статуса, всплывающее уведомление · автор @kajidog · внешний</sub>
+- **[TTS](https://krou4.github.io/claude-code-mod-showroom/#/mod/tts)** — Читает ответы Claude вслух по предложению прямо во время вывода через VOICEVOX, Irodori-TTS или команду. <sub>рисует: слеш-команда · автор @kajidog · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text

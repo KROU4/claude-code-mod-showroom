@@ -5,11 +5,11 @@
     "classic.SessionStart",
     "session.end",
     "session.measure",
+    "command.run{command=autocompact}",
     "session.compact",
     "ui.render{component=AbovePrompt}"
   ],
   "calls": [
-    "$.clock.after",
     "$.clock.every",
     "$.clock.now",
     "$.command.run",
@@ -27,14 +27,18 @@
       "hasCatch": false
     },
     {
+      "hook": "command.run{command=autocompact}",
+      "hasCatch": false
+    },
+    {
       "hook": "session.compact",
       "hasCatch": true
     }
   ],
   "stateKeys": [
+    "context-usage.compaction",
     "context-usage.context",
     "context-usage.now",
-    "context-usage.threshold",
     "context-usage.windows"
   ],
   "errors": [],
