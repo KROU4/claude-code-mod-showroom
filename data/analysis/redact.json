@@ -15,7 +15,7 @@
   "gating": [
     {
       "hook": "session.append",
-      "hasCatch": false
+      "hasCatch": true
     }
   ],
   "stateKeys": [
