@@ -22,27 +22,27 @@
   "gating": [
     {
       "hook": "tool.call{tool=Bash}",
-      "hasCatch": false
+      "hasCatch": true
     },
     {
       "hook": "tool.call{tool=Read}",
-      "hasCatch": false
+      "hasCatch": true
     },
     {
       "hook": "tool.call{tool=Edit}",
-      "hasCatch": false
+      "hasCatch": true
     },
     {
       "hook": "tool.call{tool=Write}",
-      "hasCatch": false
+      "hasCatch": true
     },
     {
       "hook": "tool.call{tool=NotebookEdit}",
-      "hasCatch": false
+      "hasCatch": true
     },
     {
       "hook": "tool.call",
-      "hasCatch": false
+      "hasCatch": true
     }
   ],
   "stateKeys": [
