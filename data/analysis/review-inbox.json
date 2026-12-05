@@ -9,6 +9,7 @@
     "tool.call{tool=?}",
     "command.run{command=review-inbox}",
     "ui.close{id=review-inbox}",
+    "ui.render{component=AbovePromptList}",
     "ui.render{component=AbovePrompt}",
     "ui.render{component=Pane, requestId=review-inbox}"
   ],
@@ -42,8 +43,7 @@
     "$.tool.call",
     "$.tool.register",
     "$.ui.focus",
-    "$.ui.invalidate",
-    "$.ui.open"
+    "$.ui.invalidate"
   ],
   "gating": [
     {
@@ -74,6 +74,7 @@
     "review-inbox.collapsed",
     "review-inbox.confirming",
     "review-inbox.directs",
+    "review-inbox.display",
     "review-inbox.dropped",
     "review-inbox.editing",
     "review-inbox.groups",
@@ -100,6 +101,7 @@
   ],
   "errors": [],
   "warnings": [
+    "modules../register.tsx: on ui.render{component=AbovePromptList}: no component is named AbovePromptList, so it never runs",
     "./register.tsx: notes truncated by claude plugin validate; calls/hooks may be incomplete"
   ],
   "validatedWith": "2.1.302",
