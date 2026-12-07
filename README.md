@@ -208,7 +208,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Model Effort Band](https://krou4.github.io/claude-code-mod-showroom/#/mod/model-effort-band)** — Цветная полоса над полем ввода: выбранная модель и усилие, с которым прошёл её последний запрос. <sub>рисует: полоса над полем ввода · автор @YeonwooSung · внешний</sub>
+- **[Model Effort Band](https://krou4.github.io/claude-code-mod-showroom/#/mod/model-effort-band)** — Цветная полоса над полем ввода: выбранная модель и усилие, с которым прошёл её последний запрос. <sub>рисует: полоса над полем ввода, слеш-команда · автор @YeonwooSung · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text
