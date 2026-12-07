@@ -208,7 +208,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Model Effort Band](https://krou4.github.io/claude-code-mod-showroom/#/mod/model-effort-band)** — A colored band above the prompt with the selected model and the effort of its last request. <sub>draws: band above the prompt · by @YeonwooSung · external</sub>
+- **[Model Effort Band](https://krou4.github.io/claude-code-mod-showroom/#/mod/model-effort-band)** — A colored band above the prompt with the selected model and the effort of its last request. <sub>draws: band above the prompt, slash command · by @YeonwooSung · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
