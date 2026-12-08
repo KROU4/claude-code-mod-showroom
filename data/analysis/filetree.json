@@ -45,8 +45,7 @@
     "$.store.get",
     "$.store.set",
     "$.ui.ask",
-    "$.ui.blit",
-    "$.ui.close"
+    "$.ui.blit"
   ],
   "gating": [
     {
@@ -88,6 +87,7 @@
   ],
   "stateKeys": [
     "filetree.activity",
+    "filetree.root",
     "filetree.theme",
     "filetree.tree",
     "filetree.visits"

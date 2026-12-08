@@ -1,12 +1,16 @@
 {
   "ok": true,
   "hooks": [
+    "session.start",
     "ui.render{component=UserMessage}",
     "ui.render{component=AssistantMessage}",
     "ui.render{component=TurnDuration}"
   ],
   "calls": [
-    "$.ui.resolve"
+    "$.env.get",
+    "$.ui.copy",
+    "$.ui.resolve",
+    "$.ui.toast"
   ],
   "gating": [],
   "stateKeys": [],

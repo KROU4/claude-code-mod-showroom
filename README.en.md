@@ -248,7 +248,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Readable Layout](https://krou4.github.io/claude-code-mod-showroom/#/mod/readable-layout)** — Your messages and Claude's answers in labeled boxes, notes as quiet lines, bold text in color. <sub>draws: transcript messages, turn duration line · by @GarvitNangru · external</sub>
+- **[Readable Layout](https://krou4.github.io/claude-code-mod-showroom/#/mod/readable-layout)** — Your messages and Claude's answers in labeled boxes, notes as quiet lines, bold text in color. <sub>draws: transcript messages, turn duration line, toast · by @GarvitNangru · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
@@ -331,7 +331,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
 
 ### Insights
 
-- **[Agent Monitor](https://krou4.github.io/claude-code-mod-showroom/#/mod/agent-monitor)** — A progress bar above the prompt that fills as Claude works through its plan, plus a subagent panel. <sub>draws: band above the prompt, pane, slash command, tool for Claude · by @GarvitNangru · external</sub>
+- **[Agent Monitor](https://krou4.github.io/claude-code-mod-showroom/#/mod/agent-monitor)** — A progress bar above the prompt that fills as Claude works through its plan, plus a subagent panel. <sub>draws: band above the prompt, pane, toast, slash command, tool for Claude · by @GarvitNangru · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text

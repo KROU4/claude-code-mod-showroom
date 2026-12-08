@@ -248,7 +248,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Readable Layout](https://krou4.github.io/claude-code-mod-showroom/#/mod/readable-layout)** — Ваши сообщения и ответы Claude в подписанных рамках, заметки тихими строками, жирный текст в цвете. <sub>рисует: сообщения в переписке, строка длительности хода · автор @GarvitNangru · внешний</sub>
+- **[Readable Layout](https://krou4.github.io/claude-code-mod-showroom/#/mod/readable-layout)** — Ваши сообщения и ответы Claude в подписанных рамках, заметки тихими строками, жирный текст в цвете. <sub>рисует: сообщения в переписке, строка длительности хода, всплывающее уведомление · автор @GarvitNangru · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text
@@ -331,7 +331,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
 
 ### Сводки
 
-- **[Agent Monitor](https://krou4.github.io/claude-code-mod-showroom/#/mod/agent-monitor)** — Полоса прогресса над полем ввода, которая заполняется по ходу плана Claude, и панель субагентов. <sub>рисует: полоса над полем ввода, панель, слеш-команда, инструмент для Claude · автор @GarvitNangru · внешний</sub>
+- **[Agent Monitor](https://krou4.github.io/claude-code-mod-showroom/#/mod/agent-monitor)** — Полоса прогресса над полем ввода, которая заполняется по ходу плана Claude, и панель субагентов. <sub>рисует: полоса над полем ввода, панель, всплывающее уведомление, слеш-команда, инструмент для Claude · автор @GarvitNangru · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text

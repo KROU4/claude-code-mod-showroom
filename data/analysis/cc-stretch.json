@@ -1,6 +1,7 @@
 {
   "ok": true,
   "hooks": [
+    "command.run{command=cc-stretch:stretch}",
     "command.run{command=cc-stretch:style}",
     "ui.render{component=AbovePrompt}",
     "classic.MessageDisplay",
@@ -9,7 +10,7 @@
     "ui.render{component=AssistantMessage}",
     "ui.message",
     "prompt.edit",
-    "prompt.*"
+    "prompt.change"
   ],
   "calls": [
     "$.clock.after",
@@ -31,6 +32,10 @@
   ],
   "gating": [
     {
+      "hook": "command.run{command=cc-stretch:stretch}",
+      "hasCatch": false
+    },
+    {
       "hook": "command.run{command=cc-stretch:style}",
       "hasCatch": false
     },
@@ -41,10 +46,6 @@
     {
       "hook": "prompt.submit",
       "hasCatch": true
-    },
-    {
-      "hook": "prompt.*",
-      "hasCatch": false
     }
   ],
   "stateKeys": [
@@ -60,6 +61,7 @@
     "cc-stretch.order",
     "cc-stretch.seen",
     "cc-stretch.streams",
+    "cc-stretch.switched",
     "cc-stretch.toolbar"
   ],
   "errors": [],
