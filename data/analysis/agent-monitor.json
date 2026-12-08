@@ -2,6 +2,9 @@
   "ok": true,
   "hooks": [
     "session.start",
+    "session.measure",
+    "session.compact",
+    "session.end",
     "command.run{command=agent-monitor}",
     "tool.describe{tool=mcp__agent-monitor__progress}",
     "tool.check{tool=mcp__agent-monitor__progress}",
@@ -22,15 +25,21 @@
     "$.clock.every",
     "$.clock.now",
     "$.command.register",
+    "$.session.compact",
     "$.state.get",
     "$.state.set",
     "$.tool.register",
     "$.ui.close",
     "$.ui.open",
     "$.ui.panes",
-    "$.ui.resolve"
+    "$.ui.resolve",
+    "$.ui.toast"
   ],
   "gating": [
+    {
+      "hook": "session.compact",
+      "hasCatch": false
+    },
     {
       "hook": "tool.check{tool=mcp__agent-monitor__progress}",
       "hasCatch": false
@@ -49,6 +58,7 @@
     }
   ],
   "stateKeys": [
+    "agent-monitor.context",
     "agent-monitor.isDoneCollapsed",
     "agent-monitor.now",
     "agent-monitor.plan",
