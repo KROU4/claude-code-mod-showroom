@@ -15,12 +15,13 @@
     "oh-my-claudeagent.notices",
     "oh-my-claudeagent.pages",
     "oh-my-claudeagent.pane",
+    "oh-my-claudeagent.runs",
     "oh-my-claudeagent.stats",
     "oh-my-claudeagent.tasks",
     "oh-my-claudeagent.turns"
   ],
   "errors": [
-    "modules../register.ts: mod-nLgofK: /tmp/mod-nLgofK/hooks/register.ts, compiled line 231 `on(\"agent.report\", ($, e, next) => dispatch(bindHost($, options), \"agent.report\"...`: \"agent.report\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules../register.ts: mod-0QQoKm: /tmp/mod-0QQoKm/hooks/register.ts, compiled line 231 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
   "warnings": [
     "plugins[0].engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",

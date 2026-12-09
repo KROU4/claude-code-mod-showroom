@@ -38,6 +38,7 @@
   "stateKeys": [
     "context-usage.compaction",
     "context-usage.context",
+    "context-usage.model",
     "context-usage.now",
     "context-usage.windows"
   ],
