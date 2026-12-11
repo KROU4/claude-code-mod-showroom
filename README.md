@@ -1649,7 +1649,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Synaptik](https://krou4.github.io/claude-code-mod-showroom/#/mod/synaptik)** — Принимайте, отклоняйте или комментируйте любую часть ответа Claude; пометки собираются в один запрос. <sub>рисует: полоса над полем ввода, строка подсказки, панель, всплывающее уведомление, слеш-команда · автор @synaptik-app · внешний</sub>
+- **[Synaptik](https://krou4.github.io/claude-code-mod-showroom/#/mod/synaptik)** — Принимайте, отклоняйте или комментируйте любую часть ответа Claude; пометки собираются в один запрос. <sub>рисует: полоса над полем ввода, строка подсказки · автор @synaptik-app · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text

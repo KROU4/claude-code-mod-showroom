@@ -1,108 +1,8 @@
 {
-  "ok": true,
-  "hooks": [
-    "session.start",
-    "classic.UserPromptSubmit",
-    "classic.Stop",
-    "ui.render{component=PromptHint}",
-    "session.end",
-    "command.run{command=synaptik}",
-    "turn.start",
-    "turn.complete",
-    "session.append",
-    "prompt.submit",
-    "ui.render{component=AgentRow}",
-    "ui.render{component=TurnDuration}",
-    "ui.message{component=AbovePrompt}",
-    "ui.fault",
-    "ui.render{component=AssistantMessage}",
-    "ui.message{component=AssistantMessage}",
-    "ui.focus{component=AbovePrompt, plugin=*}",
-    "prompt.edit",
-    "prompt.change",
-    "ui.close",
-    "ui.focus{component=Pane}",
-    "ui.scroll{component=Pane}",
-    "ui.render{component=Pane}",
-    "ui.close{id=?}",
-    "ui.scroll{component=Pane, requestId=?}",
-    "ui.focus{component=Pane, requestId=?}",
-    "ui.render{component=Pane, requestId=?}",
-    "ui.render{component=AbovePrompt}"
-  ],
-  "calls": [
-    "$.agent.list",
-    "$.agent.spawn",
-    "$.clock.every",
-    "$.clock.sleep",
-    "$.command.register",
-    "$.model.fork",
-    "$.prompt.fill",
-    "$.prompt.read",
-    "$.prompt.suggest",
-    "$.session.id",
-    "$.session.messages",
-    "$.session.send",
-    "$.state.get",
-    "$.state.set",
-    "$.ui.close",
-    "$.ui.focus",
-    "$.ui.invalidate",
-    "$.ui.open",
-    "$.ui.resolve",
-    "$.ui.scroll",
-    "$.ui.toast"
-  ],
-  "gating": [
-    {
-      "hook": "classic.UserPromptSubmit",
-      "hasCatch": true
-    },
-    {
-      "hook": "classic.Stop",
-      "hasCatch": true
-    },
-    {
-      "hook": "command.run{command=synaptik}",
-      "hasCatch": true
-    },
-    {
-      "hook": "session.append",
-      "hasCatch": true
-    },
-    {
-      "hook": "prompt.submit",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.focus{component=AbovePrompt, plugin=*}",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.close",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.focus{component=Pane}",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.scroll{component=Pane}",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.close{id=?}",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.scroll{component=Pane, requestId=?}",
-      "hasCatch": true
-    },
-    {
-      "hook": "ui.focus{component=Pane, requestId=?}",
-      "hasCatch": true
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "synaptik.commentSeed",
     "synaptik.commentSeq",
@@ -117,9 +17,9 @@
     "synaptik.selected",
     "synaptik.threads"
   ],
-  "errors": [],
-  "warnings": [
-    "modules../register.tsx: on ui.render{component=AgentRow}: no component is named AgentRow, so it never runs"
+  "errors": [
+    "modules../register.tsx: claude-code: /tmp/mod-uwoz6W/hosts/claude-code/hooks/register.tsx, compiled line 769 `on(\"agent.report\", async ($, e, next) => {`: \"agent.report\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
+  "warnings": [],
   "validatedWith": "2.1.302"
 }
