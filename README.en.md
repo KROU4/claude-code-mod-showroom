@@ -1649,7 +1649,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Synaptik](https://krou4.github.io/claude-code-mod-showroom/#/mod/synaptik)** — Accept, reject or comment on any part of Claude's reply; your marks become one prompt you send. <sub>draws: band above the prompt, hint line, pane, toast, slash command · by @synaptik-app · external</sub>
+- **[Synaptik](https://krou4.github.io/claude-code-mod-showroom/#/mod/synaptik)** — Accept, reject or comment on any part of Claude's reply; your marks become one prompt you send. <sub>draws: band above the prompt, hint line · by @synaptik-app · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
