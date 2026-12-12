@@ -60,7 +60,8 @@
     "$.ui.resolve",
     "$.ui.status",
     "$.ui.toast",
-    "$.ui.view"
+    "$.ui.view",
+    "$.vcs.detect"
   ],
   "gating": [
     {
