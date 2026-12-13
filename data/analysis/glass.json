@@ -5,6 +5,7 @@
     "config.set{key=\"glass.ground\"}",
     "command.run{command=glass-theme}",
     "config.set{key=\"glass.screenshots\"}",
+    "config.set{key=\"glass.typography\"}",
     "config.set{key=\"glass.notify\"}",
     "session.start",
     "command.run{command=storage}",
@@ -74,6 +75,10 @@
     },
     {
       "hook": "config.set{key=\"glass.screenshots\"}",
+      "hasCatch": false
+    },
+    {
+      "hook": "config.set{key=\"glass.typography\"}",
       "hasCatch": false
     },
     {
