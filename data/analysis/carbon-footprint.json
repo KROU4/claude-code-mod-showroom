@@ -20,6 +20,7 @@
     "$.command.register",
     "$.env.get",
     "$.fs.read",
+    "$.fs.stat",
     "$.prompt.fill",
     "$.prompt.read",
     "$.session.id",

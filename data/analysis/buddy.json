@@ -7,7 +7,7 @@
     "tool.call",
     "turn.complete",
     "session.end",
-    "command.run{command=buddy}",
+    "command.run{command=pet}",
     "ui.render{component=AbovePrompt}"
   ],
   "calls": [
