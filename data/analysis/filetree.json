@@ -44,8 +44,7 @@
     "$.state.set",
     "$.store.get",
     "$.store.set",
-    "$.ui.ask",
-    "$.ui.blit"
+    "$.ui.ask"
   ],
   "gating": [
     {
