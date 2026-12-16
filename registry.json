@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T23:08:39.978Z",
+  "generatedAt": "2026-12-16T14:26:08.282Z",
   "repo": {
     "owner": "KROU4",
     "name": "claude-code-mod-showroom",
@@ -1029,7 +1029,7 @@
           "agent-tree.unread"
         ],
         "errors": [
-          "modules../register.tsx: mod-XeffYq: /tmp/mod-XeffYq/hooks/register.tsx, compiled line 1813 `on(\"tool.run\", { tool: /^mcp__agent-tree__local_model$/ }, async ($, e) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: mod-EWRLPA: /tmp/mod-EWRLPA/hooks/register.tsx, compiled line 1813 `on(\"tool.run\", { tool: /^mcp__agent-tree__local_model$/ }, async ($, e) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -1041,7 +1041,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 34,
-      "pushedAt": "2026-12-14T11:00:38Z"
+      "pushedAt": "2026-12-16T12:38:27Z"
     },
     {
       "name": "agent-usage-guard",
@@ -1936,7 +1936,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "allowlist-coach",
@@ -3366,7 +3366,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "beacon",
@@ -5570,7 +5570,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "buddy-chat",
@@ -6158,7 +6158,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 6,
-      "pushedAt": "2026-12-09T03:00:20Z"
+      "pushedAt": "2026-12-16T08:02:30Z"
     },
     {
       "name": "cache-timer",
@@ -7046,7 +7046,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 6,
-      "pushedAt": "2026-12-09T03:00:20Z"
+      "pushedAt": "2026-12-16T08:02:30Z"
     },
     {
       "name": "cc-esol",
@@ -7718,7 +7718,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 19,
-      "pushedAt": "2026-11-30T17:09:33Z"
+      "pushedAt": "2026-12-16T13:35:00Z"
     },
     {
       "name": "cc-zh",
@@ -9288,7 +9288,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 0,
-      "pushedAt": "2026-12-15T07:25:30Z"
+      "pushedAt": "2026-12-16T03:12:08Z"
     },
     {
       "name": "ci-watch",
@@ -11433,7 +11433,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "command-explainer",
@@ -11584,7 +11584,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "compact-keeper",
@@ -12507,7 +12507,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 6,
-      "pushedAt": "2026-12-09T03:00:20Z"
+      "pushedAt": "2026-12-16T08:02:30Z"
     },
     {
       "name": "copy-back",
@@ -12901,7 +12901,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "crossroads",
@@ -14567,7 +14567,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "done-notify",
@@ -15864,7 +15864,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 15,
-      "pushedAt": "2026-12-15T16:14:27Z"
+      "pushedAt": "2026-12-16T02:16:35Z"
     },
     {
       "name": "file-guard",
@@ -16002,7 +16002,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "files-touched",
@@ -16217,7 +16217,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "fine-print",
@@ -17945,7 +17945,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "glass",
@@ -18297,7 +18297,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 20,
-      "pushedAt": "2026-12-14T03:16:08Z"
+      "pushedAt": "2026-12-16T09:35:10Z"
     },
     {
       "name": "goal-pin",
@@ -18455,7 +18455,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-15T23:04:30Z"
+      "pushedAt": "2026-12-16T14:22:24Z"
     },
     {
       "name": "guard",
@@ -18621,7 +18621,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 0,
-      "pushedAt": "2026-12-15T07:25:30Z"
+      "pushedAt": "2026-12-16T03:12:08Z"
     },
     {
       "name": "guardrails",
@@ -20669,7 +20669,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "inline-images",
@@ -27174,7 +27174,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "noted",
@@ -27530,7 +27530,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 0,
-      "pushedAt": "2026-12-15T07:25:30Z"
+      "pushedAt": "2026-12-16T03:12:08Z"
     },
     {
       "name": "oh-my-claudeagent",
@@ -27689,7 +27689,7 @@
           "oh-my-claudeagent.turns"
         ],
         "errors": [
-          "modules../register.ts: mod-uy4Mga: /tmp/mod-uy4Mga/hooks/register.ts, compiled line 231 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.ts: mod-vNACrF: /tmp/mod-vNACrF/hooks/register.ts, compiled line 231 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "plugins[0].engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
@@ -30014,7 +30014,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-15T23:04:30Z"
+      "pushedAt": "2026-12-16T14:22:24Z"
     },
     {
       "name": "pins",
@@ -35415,7 +35415,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 0,
-      "pushedAt": "2026-12-15T07:25:30Z"
+      "pushedAt": "2026-12-16T03:12:08Z"
     },
     {
       "name": "redline",
@@ -35803,7 +35803,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-15T23:04:30Z"
+      "pushedAt": "2026-12-16T14:22:24Z"
     },
     {
       "name": "review-inbox",
@@ -36112,7 +36112,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 10,
-      "pushedAt": "2026-12-15T08:22:20Z"
+      "pushedAt": "2026-12-16T09:27:57Z"
     },
     {
       "name": "rich-ui",
@@ -37753,7 +37753,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "session-band",
@@ -39714,7 +39714,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 2,
-      "pushedAt": "2026-12-14T19:24:11Z"
+      "pushedAt": "2026-12-15T23:13:13Z"
     },
     {
       "name": "snake",
@@ -40144,7 +40144,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "spinner-packs",
@@ -40268,7 +40268,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "st-code-display",
@@ -40994,7 +40994,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "style-cop",
@@ -42138,7 +42138,7 @@
           "synaptik.threads"
         ],
         "errors": [
-          "modules../register.tsx: claude-code: /tmp/mod-IIrggu/hosts/claude-code/hooks/register.tsx, compiled line 803 `on(\"agent.report\", async ($, e, next) => {`: \"agent.report\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: claude-code: /tmp/mod-JXDJtd/hosts/claude-code/hooks/register.tsx, compiled line 803 `on(\"agent.report\", async ($, e, next) => {`: \"agent.report\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep."
@@ -42828,7 +42828,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "tldr",
@@ -42957,7 +42957,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "token-optimizer",
@@ -43164,8 +43164,8 @@
       },
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
-      "stars": 3347,
-      "pushedAt": "2026-12-15T02:20:27Z"
+      "stars": 3350,
+      "pushedAt": "2026-12-16T02:36:35Z"
     },
     {
       "name": "token-watch",
@@ -43660,7 +43660,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "topic-guard",
@@ -43976,7 +43976,7 @@
           "tts.speech"
         ],
         "errors": [
-          "modules../register.tsx: mod-xYmzE0: /tmp/mod-xYmzE0/hooks/register.tsx, compiled line 978 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: mod-jNahZl: /tmp/mod-jNahZl/hooks/register.tsx, compiled line 978 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "plugins[0] plugin.json → engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
@@ -44329,7 +44329,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 0,
-      "pushedAt": "2026-12-15T07:25:30Z"
+      "pushedAt": "2026-12-16T03:12:08Z"
     },
     {
       "name": "turn-timeline",
@@ -46557,7 +46557,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-15T23:04:30Z"
+      "pushedAt": "2026-12-16T14:22:24Z"
     },
     {
       "name": "wirepane",
@@ -47589,7 +47589,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-15T12:16:10Z"
+      "pushedAt": "2026-12-16T01:31:56Z"
     },
     {
       "name": "brickfall",
@@ -51969,7 +51969,7 @@
       },
       "addedAt": "2026-10-20T18:50:35Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 559,
+      "stars": 562,
       "pushedAt": "2026-12-15T17:27:36Z"
     },
     {
@@ -58764,7 +58764,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 1721,
+      "stars": 1729,
       "pushedAt": "2026-11-30T23:58:12Z"
     },
     {
@@ -63054,7 +63054,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 136,
+      "stars": 137,
       "pushedAt": "2026-11-22T19:38:46Z"
     },
     {
@@ -64412,7 +64412,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 410,
+      "stars": 411,
       "pushedAt": "2026-11-19T00:45:25Z"
     },
     {
@@ -64631,8 +64631,8 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 9676,
-      "pushedAt": "2026-12-15T19:41:37Z"
+      "stars": 9689,
+      "pushedAt": "2026-12-16T11:26:39Z"
     },
     {
       "name": "focus-timer",
@@ -66244,7 +66244,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 5013,
+      "stars": 5011,
       "pushedAt": "2026-12-08T23:04:44Z"
     },
     {
@@ -67034,7 +67034,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 1721,
+      "stars": 1729,
       "pushedAt": "2026-11-30T23:58:12Z"
     },
     {
@@ -68379,7 +68379,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 379,
+      "stars": 380,
       "pushedAt": "2026-11-22T18:26:55Z"
     },
     {
@@ -68663,7 +68663,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 331,
+      "stars": 332,
       "pushedAt": "2026-12-15T09:04:32Z"
     },
     {
@@ -69082,7 +69082,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 331,
+      "stars": 332,
       "pushedAt": "2026-12-15T09:04:32Z"
     },
     {
@@ -69273,7 +69273,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 1721,
+      "stars": 1729,
       "pushedAt": "2026-11-30T23:58:12Z"
     },
     {
