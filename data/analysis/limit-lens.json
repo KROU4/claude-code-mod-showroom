@@ -16,6 +16,7 @@
     "$.env.get",
     "$.fs.exists",
     "$.fs.list",
+    "$.fs.read",
     "$.http.fetch",
     "$.process.run",
     "$.session.id",

@@ -32,19 +32,19 @@
     "$.fs.exists",
     "$.fs.list",
     "$.fs.read",
+    "$.fs.remove",
+    "$.fs.rename",
     "$.fs.stat",
     "$.fs.write",
     "$.process.run",
     "$.process.spawn",
     "$.session.cwd",
     "$.session.id",
+    "$.session.info",
     "$.session.surfaces",
-    "$.session.version",
     "$.state.get",
     "$.state.set",
-    "$.store.get",
-    "$.store.set",
-    "$.ui.ask"
+    "$.store.get"
   ],
   "gating": [
     {
