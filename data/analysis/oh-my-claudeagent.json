@@ -21,7 +21,7 @@
     "oh-my-claudeagent.turns"
   ],
   "errors": [
-    "modules../register.ts: mod-AwfGTN: /tmp/mod-AwfGTN/hooks/register.ts, compiled line 232 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules../register.ts: mod-ywCUwZ: /tmp/mod-ywCUwZ/hooks/register.ts, compiled line 232 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
   "warnings": [
     "plugins[0].engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
