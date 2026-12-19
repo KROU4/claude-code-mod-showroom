@@ -6,12 +6,15 @@
     "tool.call",
     "agent.spawn",
     "turn.complete",
+    "classic.SessionStart",
     "ui.render{component=Spinner}",
     "ui.render{component=Pane, requestId=roadraven}"
   ],
   "calls": [
+    "$.agent.list",
     "$.agent.spawn",
     "$.clock.every",
+    "$.clock.sleep",
     "$.command.register",
     "$.env.get",
     "$.fs.exists",
@@ -19,6 +22,7 @@
     "$.mcp.call",
     "$.prompt.submit",
     "$.session.append",
+    "$.session.root",
     "$.settings.read",
     "$.state.get",
     "$.state.set",
@@ -38,6 +42,10 @@
     {
       "hook": "agent.spawn",
       "hasCatch": false
+    },
+    {
+      "hook": "classic.SessionStart",
+      "hasCatch": false
     }
   ],
   "stateKeys": [
@@ -46,6 +54,7 @@
     "roadraven-hud.autoOpened",
     "roadraven-hud.confirmRun",
     "roadraven-hud.decisions",
+    "roadraven-hud.elsewhere",
     "roadraven-hud.error",
     "roadraven-hud.isSending",
     "roadraven-hud.itemNotes",
@@ -59,6 +68,7 @@
     "roadraven-hud.refreshing",
     "roadraven-hud.roadmapPath",
     "roadraven-hud.runNotes",
+    "roadraven-hud.runs",
     "roadraven-hud.seenRevision",
     "roadraven-hud.seenUat",
     "roadraven-hud.sent",

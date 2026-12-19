@@ -3,6 +3,7 @@
   "hooks": [
     "session.start",
     "command.run{command=buddy}",
+    "command.run{command=buddy-chat}",
     "ui.close{id=buddy-chat}",
     "command.run{command=buddy-id}",
     "command.run{command=buddy-name}",
@@ -32,6 +33,7 @@
     "$.fs.stat",
     "$.fs.write",
     "$.http.fetch",
+    "$.http.stream",
     "$.process.run",
     "$.process.spawn",
     "$.prompt.submit",
