@@ -3,7 +3,7 @@
   "hooks": [
     "session.start",
     "command.run{command=buddy}",
-    "command.run{command=buddy-chat}",
+    "command.run{command=buddy-open}",
     "ui.close{id=buddy-chat}",
     "command.run{command=buddy-id}",
     "command.run{command=buddy-name}",
@@ -38,6 +38,7 @@
     "$.process.spawn",
     "$.prompt.submit",
     "$.session.id",
+    "$.session.version",
     "$.store.delete",
     "$.store.get",
     "$.store.keys",
