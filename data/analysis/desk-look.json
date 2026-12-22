@@ -30,11 +30,11 @@
     "command.run{command=desk-pr}",
     "tool.call",
     "ui.render{component=UserMessage}",
+    "ui.render{plugin=desk-look, component=comments}",
     "ui.render{component=AssistantMessage}",
     "ui.render{component=ToolUse}",
     "ui.render{component=ToolResult}",
-    "ui.render{component=ToolGroup}",
-    "ui.render{component=Spinner}"
+    "ui.render{component=ToolGroup}"
   ],
   "calls": [
     "$.agent.list",
@@ -56,10 +56,10 @@
     "$.prompt.fill",
     "$.prompt.paint",
     "$.prompt.read",
+    "$.session.append",
     "$.session.cwd",
     "$.session.id",
-    "$.session.info",
-    "$.session.machine"
+    "$.session.info"
   ],
   "gating": [
     {
@@ -131,8 +131,8 @@
     "desk-look.diffFilter",
     "desk-look.diffGaps",
     "desk-look.diffView",
-    "desk-look.diffWindow",
     "desk-look.diffWrap",
+    "desk-look.engineThumbnails",
     "desk-look.folded",
     "desk-look.graphics",
     "desk-look.herdrRemote",
@@ -147,7 +147,6 @@
     "desk-look.pr",
     "desk-look.preview",
     "desk-look.previewSource",
-    "desk-look.previewWindow",
     "desk-look.previewWritten",
     "desk-look.promptOrigin",
     "desk-look.repo",
@@ -169,6 +168,7 @@
   "errors": [],
   "warnings": [
     "engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
+    "modules../register.tsx: on ui.render{plugin=desk-look, component=comments}: no component is named comments, so it never runs",
     "modules../register.tsx: on ui.render{component=AbovePromptList}: no component is named AbovePromptList, so it never runs",
     "./types/index.d.ts: notes truncated by claude plugin validate; calls/hooks may be incomplete",
     "./register.tsx: notes truncated by claude plugin validate; calls/hooks may be incomplete"

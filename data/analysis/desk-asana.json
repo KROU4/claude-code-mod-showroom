@@ -58,10 +58,12 @@
   "stateKeys": [
     "desk-asana.asana",
     "desk-asana.asanaEdit",
+    "desk-asana.asanaForm",
     "desk-asana.asanaProject",
     "desk-asana.asanaProjects",
     "desk-asana.asanaSearch",
     "desk-asana.asanaTab",
+    "desk-asana.asanaTaskEdit",
     "desk-asana.asanaUsers",
     "desk-asana.asanaView",
     "desk-asana.folded",
