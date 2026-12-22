@@ -51,7 +51,8 @@
     "$.store.get",
     "$.store.set",
     "$.tool.register",
-    "$.ui.close"
+    "$.ui.close",
+    "$.ui.copy"
   ],
   "gating": [
     {
