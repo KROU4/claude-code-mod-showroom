@@ -7,6 +7,7 @@
     "classic.MessageDisplay",
     "prompt.compose",
     "prompt.submit",
+    "classic.PostToolBatch",
     "ui.render{component=AssistantMessage}",
     "ui.message",
     "prompt.edit",
@@ -47,6 +48,10 @@
     {
       "hook": "prompt.submit",
       "hasCatch": true
+    },
+    {
+      "hook": "classic.PostToolBatch",
+      "hasCatch": true
     }
   ],
   "stateKeys": [
@@ -60,6 +65,7 @@
     "cc-stretch.newest",
     "cc-stretch.open",
     "cc-stretch.order",
+    "cc-stretch.remindedAt",
     "cc-stretch.reminder",
     "cc-stretch.seen",
     "cc-stretch.streams",
