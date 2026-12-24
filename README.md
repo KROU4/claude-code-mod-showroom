@@ -691,7 +691,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Token Optimizer](https://krou4.github.io/claude-code-mod-showroom/#/mod/token-optimizer)** — Проверяет и урезает то, чем забит контекст; в десктопном приложении — полоса здоровья сессии с Clawd. <sub>рисует: полоса над полем ввода, всплывающее уведомление · автор @alexgreensh · внешний</sub>
+- **[Token Optimizer](https://krou4.github.io/claude-code-mod-showroom/#/mod/token-optimizer)** — Проверяет и урезает то, чем забит контекст; в десктопном приложении — полоса здоровья сессии с Clawd. <sub>рисует: полоса над полем ввода · автор @alexgreensh · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text
@@ -1441,7 +1441,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Notify](https://krou4.github.io/claude-code-mod-showroom/#/mod/notify)** — Уведомления на компьютер и телефон: долгий ход закончен, ждёт запрос разрешения или вопрос. <sub>рисует: системное уведомление, слеш-команда · автор @StanislavKozachenko · внешний</sub>
+- **[Notify](https://krou4.github.io/claude-code-mod-showroom/#/mod/notify)** — Уведомления на компьютер и телефон: долгий ход закончен, ждёт запрос разрешения или вопрос. <sub>рисует: системное уведомление · автор @StanislavKozachenko · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text

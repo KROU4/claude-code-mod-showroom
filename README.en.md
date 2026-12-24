@@ -691,7 +691,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Token Optimizer](https://krou4.github.io/claude-code-mod-showroom/#/mod/token-optimizer)** — Audits and trims what fills your context, with a session-health bar and Clawd in the desktop app. <sub>draws: band above the prompt, toast · by @alexgreensh · external</sub>
+- **[Token Optimizer](https://krou4.github.io/claude-code-mod-showroom/#/mod/token-optimizer)** — Audits and trims what fills your context, with a session-health bar and Clawd in the desktop app. <sub>draws: band above the prompt · by @alexgreensh · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
@@ -1441,7 +1441,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Notify](https://krou4.github.io/claude-code-mod-showroom/#/mod/notify)** — Desktop and phone notifications for a finished long turn, a waiting permission prompt or a question. <sub>draws: notification, slash command · by @StanislavKozachenko · external</sub>
+- **[Notify](https://krou4.github.io/claude-code-mod-showroom/#/mod/notify)** — Desktop and phone notifications for a finished long turn, a waiting permission prompt or a question. <sub>draws: notification · by @StanislavKozachenko · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text

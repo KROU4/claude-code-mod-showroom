@@ -3,14 +3,16 @@
   "hooks": [
     "session.start",
     "command.run{command=usage-stats}",
+    "session.measure",
     "ui.render{component=Pane, requestId=usage-stats}"
   ],
   "calls": [
+    "$.clock.now",
     "$.command.register",
-    "$.env.get",
-    "$.fs.read",
-    "$.fs.write",
+    "$.mcp.call",
     "$.process.run",
+    "$.session.id",
+    "$.session.usage",
     "$.state.get",
     "$.state.set",
     "$.ui.open",
@@ -19,11 +21,8 @@
   ],
   "gating": [],
   "stateKeys": [
-    "usage-stats.hidden",
-    "usage-stats.live",
-    "usage-stats.range",
     "usage-stats.status",
-    "usage-stats.tab"
+    "usage-stats.summary"
   ],
   "errors": [],
   "warnings": [

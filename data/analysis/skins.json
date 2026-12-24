@@ -104,11 +104,16 @@
     "skins.settle",
     "skins.showAll",
     "skins.startedAt",
+    "skins.storedAt",
+    "skins.timeFormat",
     "skins.touched",
     "skins.turns",
     "skins.usage"
   ],
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "plugins[0] plugin.json → network: Unknown field 'network'. Claude Code ignores it at load time.",
+    "network: Unknown field 'network'. Claude Code ignores it at load time."
+  ],
   "validatedWith": "2.1.302"
 }
