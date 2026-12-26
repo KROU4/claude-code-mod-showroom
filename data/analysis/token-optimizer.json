@@ -13,7 +13,7 @@
     "token-optimizer.ui"
   ],
   "errors": [
-    "modules.../desktop/token-optimizer-desktop/hooks/register.tsx: mod-Yn06Mg: /tmp/mod-Yn06Mg/desktop/token-optimizer-desktop/hooks/suggestions.ts, compiled line 53 `on(\"ui.offer\", { kind: \"suggestion\" }, async ($, e, next) => {`: \"ui.offer\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules.../desktop/token-optimizer-desktop/hooks/register.tsx: mod-MaYm8N: /tmp/mod-MaYm8N/desktop/token-optimizer-desktop/hooks/suggestions.ts, compiled line 53 `on(\"ui.offer\", { kind: \"suggestion\" }, async ($, e, next) => {`: \"ui.offer\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
   "warnings": [],
   "validatedWith": "2.1.302"

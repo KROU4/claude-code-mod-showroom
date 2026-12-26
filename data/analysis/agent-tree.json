@@ -13,8 +13,11 @@
     "agent-tree.unread"
   ],
   "errors": [
-    "modules../register.tsx: mod-iBGdtj: /tmp/mod-iBGdtj/hooks/register.tsx, compiled line 1893 `on(\"tool.run\", { tool: /^mcp__agent-tree__local_model$/ }, async ($, e) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules../register.tsx: mod-SDKtGu: /tmp/mod-SDKtGu/hooks/register.tsx, compiled line 2119 `on(\"tool.run\", { tool: /^mcp__agent-tree__local_model$/ }, async ($, e) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
-  "warnings": [],
+  "warnings": [
+    "plugins[0] plugin.json → network: Unknown field 'network'. Claude Code ignores it at load time.",
+    "network: Unknown field 'network'. Claude Code ignores it at load time."
+  ],
   "validatedWith": "2.1.302"
 }
