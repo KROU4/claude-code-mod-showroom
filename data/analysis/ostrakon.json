@@ -33,7 +33,7 @@
     "$.fs.read",
     "$.fs.stat",
     "$.fs.write",
-    "$.http.fetch",
+    "$.http.stream",
     "$.model.complete",
     "$.model.fork",
     "$.process.run",
@@ -44,15 +44,13 @@
     "$.session.id",
     "$.session.repo",
     "$.session.root",
+    "$.session.surfaces",
     "$.session.version",
     "$.state.get",
     "$.state.set",
     "$.store.delete",
     "$.store.get",
-    "$.store.set",
-    "$.tool.register",
-    "$.ui.close",
-    "$.ui.copy"
+    "$.store.set"
   ],
   "gating": [
     {
