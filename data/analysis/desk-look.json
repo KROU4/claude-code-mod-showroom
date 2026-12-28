@@ -14,6 +14,7 @@
     "prompt.submit",
     "session.append",
     "turn.start",
+    "classic.Stop",
     "turn.complete",
     "command.run{command=desk-sessions}",
     "command.run{command=desk-update}",
@@ -33,8 +34,7 @@
     "ui.render{plugin=desk-look, component=comments}",
     "ui.render{component=AssistantMessage}",
     "ui.render{component=ToolUse}",
-    "ui.render{component=ToolResult}",
-    "ui.render{component=ToolGroup}"
+    "ui.render{component=ToolResult}"
   ],
   "calls": [
     "$.agent.list",
@@ -57,9 +57,7 @@
     "$.prompt.paint",
     "$.prompt.read",
     "$.session.append",
-    "$.session.cwd",
-    "$.session.id",
-    "$.session.info"
+    "$.session.cwd"
   ],
   "gating": [
     {
@@ -99,7 +97,51 @@
       "hasCatch": false
     },
     {
+      "hook": "classic.Stop",
+      "hasCatch": true
+    },
+    {
+      "hook": "command.run{command=desk-sessions}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-preview}",
+      "hasCatch": false
+    },
+    {
       "hook": "tool.call{tool=?}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-fold}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-quote}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-context}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-diff}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-activity}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-monitor}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-tasks}",
+      "hasCatch": false
+    },
+    {
+      "hook": "command.run{command=desk-pr}",
       "hasCatch": false
     },
     {
@@ -126,6 +168,7 @@
     "desk-look.agents",
     "desk-look.ask",
     "desk-look.bandDoneAt",
+    "desk-look.cardTick",
     "desk-look.commentDraft",
     "desk-look.diff",
     "desk-look.diffFilter",
@@ -136,13 +179,15 @@
     "desk-look.folded",
     "desk-look.graphics",
     "desk-look.herdrRemote",
-    "desk-look.images",
     "desk-look.lang",
     "desk-look.lineComments",
+    "desk-look.linkRoot",
     "desk-look.liveSessions",
     "desk-look.monitorClock",
     "desk-look.notRun",
     "desk-look.open",
+    "desk-look.openRow",
+    "desk-look.otherRepo",
     "desk-look.pendingEdits",
     "desk-look.pr",
     "desk-look.preview",
@@ -150,17 +195,19 @@
     "desk-look.previewWritten",
     "desk-look.promptOrigin",
     "desk-look.repo",
-    "desk-look.runRow",
+    "desk-look.repoPick",
+    "desk-look.repoTabs",
+    "desk-look.rowTick",
+    "desk-look.savedCards",
+    "desk-look.scheduled",
     "desk-look.sessionEdits",
     "desk-look.sessionQuery",
     "desk-look.sessions",
     "desk-look.slackOpen",
     "desk-look.stepEffort",
     "desk-look.surface",
-    "desk-look.taskOutput",
     "desk-look.tasks",
     "desk-look.tick",
-    "desk-look.turnCards",
     "desk-look.turnStartedAt",
     "desk-look.usage",
     "desk-look.usageBreakdown"
