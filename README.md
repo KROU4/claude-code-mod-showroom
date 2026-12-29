@@ -902,7 +902,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Guard](https://krou4.github.io/claude-code-mod-showroom/#/mod/guard)** — Не пускает разрушительные команды и чтение секретных файлов в любой части команды, в Bash и PowerShell. <sub>рисует: блокировка инструментов, строка статуса, всплывающее уведомление, слеш-команда · автор @StanislavKozachenko · внешний</sub>
+- **[Guard](https://krou4.github.io/claude-code-mod-showroom/#/mod/guard)** — Не пускает разрушительные команды и чтение секретных файлов в любой части команды, в Bash и PowerShell. <sub>рисует: блокировка инструментов, строка статуса · автор @StanislavKozachenko · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text
@@ -1030,7 +1030,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Redact](https://krou4.github.io/claude-code-mod-showroom/#/mod/redact)** — Ключи, токены и пароли из вывода инструментов заменяются до того, как их прочтёт модель. <sub>рисует: строка статуса, всплывающее уведомление, слеш-команда · автор @StanislavKozachenko · внешний</sub>
+- **[Redact](https://krou4.github.io/claude-code-mod-showroom/#/mod/redact)** — Ключи, токены и пароли из вывода инструментов заменяются до того, как их прочтёт модель. <sub>рисует: строка статуса · автор @StanislavKozachenko · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text

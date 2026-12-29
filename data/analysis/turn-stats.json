@@ -1,36 +1,14 @@
 {
-  "ok": true,
-  "hooks": [
-    "session.start",
-    "turn.start",
-    "tool.call",
-    "turn.complete",
-    "session.append",
-    "ui.render{component=TurnDuration}"
-  ],
-  "calls": [
-    "$.session.cwd",
-    "$.session.usage",
-    "$.state.get",
-    "$.state.set",
-    "$.store.get",
-    "$.store.set",
-    "$.ui.resolve"
-  ],
-  "gating": [
-    {
-      "hook": "tool.call",
-      "hasCatch": false
-    },
-    {
-      "hook": "session.append",
-      "hasCatch": false
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "turn-stats.lines"
   ],
-  "errors": [],
+  "errors": [
+    "modules../register.tsx: turn-stats: /tmp/mod-nIltKM/plugins/turn-stats/hooks/register.tsx, compiled line 31 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+  ],
   "warnings": [],
   "validatedWith": "2.1.302"
 }
