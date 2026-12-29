@@ -1,55 +1,15 @@
 {
-  "ok": true,
-  "hooks": [
-    "session.start",
-    "tool.call{tool=Bash}",
-    "tool.call{tool=Read}",
-    "tool.call{tool=Edit}",
-    "tool.call{tool=Write}",
-    "tool.call{tool=NotebookEdit}",
-    "tool.call",
-    "command.run{command=guard}"
-  ],
-  "calls": [
-    "$.clock.now",
-    "$.command.register",
-    "$.fs.stat",
-    "$.state.get",
-    "$.state.set",
-    "$.ui.status",
-    "$.ui.toast"
-  ],
-  "gating": [
-    {
-      "hook": "tool.call{tool=Bash}",
-      "hasCatch": true
-    },
-    {
-      "hook": "tool.call{tool=Read}",
-      "hasCatch": true
-    },
-    {
-      "hook": "tool.call{tool=Edit}",
-      "hasCatch": true
-    },
-    {
-      "hook": "tool.call{tool=Write}",
-      "hasCatch": true
-    },
-    {
-      "hook": "tool.call{tool=NotebookEdit}",
-      "hasCatch": true
-    },
-    {
-      "hook": "tool.call",
-      "hasCatch": true
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "guard.blocks",
     "guard.isPaused"
   ],
-  "errors": [],
+  "errors": [
+    "modules../register.ts: guard: /tmp/mod-nGPTfI/plugins/guard/hooks/register.ts, compiled line 84 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+  ],
   "warnings": [],
   "validatedWith": "2.1.302"
 }

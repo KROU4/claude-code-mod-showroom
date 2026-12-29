@@ -1,28 +1,15 @@
 {
-  "ok": true,
-  "hooks": [
-    "session.start",
-    "session.append",
-    "command.run{command=redact}"
-  ],
-  "calls": [
-    "$.command.register",
-    "$.state.get",
-    "$.state.set",
-    "$.ui.status",
-    "$.ui.toast"
-  ],
-  "gating": [
-    {
-      "hook": "session.append",
-      "hasCatch": true
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "redact.hits",
     "redact.isPaused"
   ],
-  "errors": [],
+  "errors": [
+    "modules../register.ts: redact: /tmp/mod-PI8vdV/plugins/redact/hooks/register.ts, compiled line 28 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+  ],
   "warnings": [],
   "validatedWith": "2.1.302"
 }

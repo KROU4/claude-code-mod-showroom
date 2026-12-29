@@ -1,49 +1,16 @@
 {
-  "ok": true,
-  "hooks": [
-    "session.start",
-    "tool.call{tool=Bash}",
-    "tool.call{tool=Write}",
-    "tool.call{tool=Edit}",
-    "command.run{command=ci-budget}"
-  ],
-  "calls": [
-    "$.clock.after",
-    "$.clock.every",
-    "$.clock.now",
-    "$.command.list",
-    "$.command.register",
-    "$.env.get",
-    "$.fs.read",
-    "$.process.run",
-    "$.session.cwd",
-    "$.state.get",
-    "$.state.set",
-    "$.store.get",
-    "$.store.set",
-    "$.ui.status",
-    "$.ui.toast"
-  ],
-  "gating": [
-    {
-      "hook": "tool.call{tool=Bash}",
-      "hasCatch": false
-    },
-    {
-      "hook": "tool.call{tool=Write}",
-      "hasCatch": false
-    },
-    {
-      "hook": "tool.call{tool=Edit}",
-      "hasCatch": false
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "ci-budget.isPaused",
     "ci-budget.snapshot",
     "ci-budget.watch"
   ],
-  "errors": [],
+  "errors": [
+    "modules../register.ts: ci-budget: /tmp/mod-41uXTq/plugins/ci-budget/hooks/register.ts, compiled line 458 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+  ],
   "warnings": [],
   "validatedWith": "2.1.302"
 }

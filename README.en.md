@@ -902,7 +902,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Guard](https://krou4.github.io/claude-code-mod-showroom/#/mod/guard)** — Refuses destructive shell commands and secret files anywhere in a command, in Bash and PowerShell. <sub>draws: tool guard, status line, toast, slash command · by @StanislavKozachenko · external</sub>
+- **[Guard](https://krou4.github.io/claude-code-mod-showroom/#/mod/guard)** — Refuses destructive shell commands and secret files anywhere in a command, in Bash and PowerShell. <sub>draws: tool guard, status line · by @StanislavKozachenko · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
@@ -1030,7 +1030,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Redact](https://krou4.github.io/claude-code-mod-showroom/#/mod/redact)** — Keys, tokens and passwords that tools print are replaced before the model reads them. <sub>draws: status line, toast, slash command · by @StanislavKozachenko · external</sub>
+- **[Redact](https://krou4.github.io/claude-code-mod-showroom/#/mod/redact)** — Keys, tokens and passwords that tools print are replaced before the model reads them. <sub>draws: status line · by @StanislavKozachenko · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
