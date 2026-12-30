@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T11:01:56.270Z",
+  "generatedAt": "2026-12-30T10:47:45.061Z",
   "repo": {
     "owner": "KROU4",
     "name": "claude-code-mod-showroom",
@@ -373,7 +373,7 @@
       },
       "addedAt": "2026-11-06T09:34:29Z",
       "updatedAt": "2026-11-06T09:34:29Z",
-      "stars": 9,
+      "stars": 10,
       "pushedAt": "2026-11-11T06:21:22Z"
     },
     {
@@ -1029,7 +1029,7 @@
           "agent-tree.unread"
         ],
         "errors": [
-          "modules../register.tsx: mod-rA4OyC: /tmp/mod-rA4OyC/hooks/register.tsx, compiled line 2119 `on(\"tool.run\", { tool: /^mcp__agent-tree__local_model$/ }, async ($, e) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: mod-vD98m6: /tmp/mod-vD98m6/hooks/register.tsx, compiled line 2119 `on(\"tool.run\", { tool: /^mcp__agent-tree__local_model$/ }, async ($, e) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "plugins[0] plugin.json → network: Unknown field 'network'. Claude Code ignores it at load time.",
@@ -1940,7 +1940,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "allowlist-coach",
@@ -3370,7 +3370,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "beacon",
@@ -3797,7 +3797,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 0,
-      "pushedAt": "2026-12-28T23:40:59Z"
+      "pushedAt": "2026-12-30T06:39:32Z"
     },
     {
       "name": "big-output",
@@ -5574,7 +5574,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "buddy-chat",
@@ -6165,7 +6165,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 6,
-      "pushedAt": "2026-12-16T08:02:30Z"
+      "pushedAt": "2026-12-30T05:56:20Z"
     },
     {
       "name": "cache-timer",
@@ -6323,7 +6323,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "cactus-pane",
@@ -6775,7 +6775,7 @@
       },
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
-      "stars": 284,
+      "stars": 285,
       "pushedAt": "2026-12-28T06:38:11Z"
     },
     {
@@ -7053,7 +7053,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 6,
-      "pushedAt": "2026-12-16T08:02:30Z"
+      "pushedAt": "2026-12-30T05:56:20Z"
     },
     {
       "name": "cc-esol",
@@ -8556,7 +8556,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "changes",
@@ -9247,7 +9247,7 @@
           "ci-budget.watch"
         ],
         "errors": [
-          "modules../register.ts: ci-budget: /tmp/mod-41uXTq/plugins/ci-budget/hooks/register.ts, compiled line 458 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.ts: ci-budget: /tmp/mod-yRFDav/plugins/ci-budget/hooks/register.ts, compiled line 458 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -9435,7 +9435,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "circuit-breaker",
@@ -9887,7 +9887,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 3,
-      "pushedAt": "2026-12-28T16:51:39Z"
+      "pushedAt": "2026-12-29T15:08:50Z"
     },
     {
       "name": "claudeopticon",
@@ -10158,7 +10158,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 1,
-      "pushedAt": "2026-12-03T19:01:26Z"
+      "pushedAt": "2026-12-30T02:17:40Z"
     },
     {
       "name": "claudinho",
@@ -10348,7 +10348,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 38,
-      "pushedAt": "2026-12-29T10:51:41Z"
+      "pushedAt": "2026-12-30T10:43:00Z"
     },
     {
       "name": "clear-resume",
@@ -11404,7 +11404,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "command-explainer",
@@ -11555,7 +11555,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "compact-keeper",
@@ -11702,7 +11702,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "connect-four",
@@ -12478,7 +12478,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 6,
-      "pushedAt": "2026-12-16T08:02:30Z"
+      "pushedAt": "2026-12-30T05:56:20Z"
     },
     {
       "name": "copy-back",
@@ -12872,7 +12872,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "crossroads",
@@ -14586,7 +14586,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "done-notify",
@@ -15840,9 +15840,11 @@
           "$.env.get",
           "$.fs.exists",
           "$.fs.read",
+          "$.fs.stat",
           "$.fs.write",
           "$.process.run",
           "$.session.messages",
+          "$.session.version",
           "$.state.get",
           "$.state.set",
           "$.ui.close",
@@ -15862,6 +15864,7 @@
           }
         ],
         "stateKeys": [
+          "engine.cellPixels",
           "figures.opened",
           "figures.selected"
         ],
@@ -15883,7 +15886,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 15,
-      "pushedAt": "2026-12-24T05:48:25Z"
+      "pushedAt": "2026-12-30T07:14:50Z"
     },
     {
       "name": "file-guard",
@@ -16021,7 +16024,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "files-touched",
@@ -16236,7 +16239,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "fine-print",
@@ -17964,7 +17967,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "glass",
@@ -18474,7 +18477,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-29T10:57:27Z"
+      "pushedAt": "2026-12-30T10:44:19Z"
     },
     {
       "name": "guard",
@@ -18584,7 +18587,7 @@
           "guard.isPaused"
         ],
         "errors": [
-          "modules../register.ts: guard: /tmp/mod-nGPTfI/plugins/guard/hooks/register.ts, compiled line 84 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.ts: guard: /tmp/mod-WGhGAD/plugins/guard/hooks/register.ts, compiled line 84 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -18712,7 +18715,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "halftime",
@@ -20500,7 +20503,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "injection-guard",
@@ -20644,7 +20647,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "inline-images",
@@ -26027,7 +26030,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "mcp-diet",
@@ -27151,7 +27154,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "noted",
@@ -27454,7 +27457,7 @@
         "gating": [],
         "stateKeys": [],
         "errors": [
-          "modules../register.ts: notify: /tmp/mod-S8uPkq/plugins/notify/hooks/register.ts, compiled line 133 `on(\"tool.run\", ($, e, next) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.ts: notify: /tmp/mod-sc4zEt/plugins/notify/hooks/register.ts, compiled line 133 `on(\"tool.run\", ($, e, next) => {`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -27625,7 +27628,7 @@
           "oh-my-claudeagent.turns"
         ],
         "errors": [
-          "modules../register.ts: mod-vvjlra: /tmp/mod-vvjlra/hooks/register.ts, compiled line 231 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.ts: mod-Dou8du: /tmp/mod-Dou8du/hooks/register.ts, compiled line 231 `on(\"session.load\", ($, e, next) => loadSession(bindHost($, options), e, next));`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "plugins[0].engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
@@ -28185,7 +28188,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 4,
-      "pushedAt": "2026-12-28T11:46:46Z"
+      "pushedAt": "2026-12-30T01:45:51Z"
     },
     {
       "name": "otomatik-devir",
@@ -28682,8 +28685,8 @@
       },
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
-      "stars": 6,
-      "pushedAt": "2026-12-29T05:13:53Z"
+      "stars": 7,
+      "pushedAt": "2026-12-30T09:31:10Z"
     },
     {
       "name": "owner-rep",
@@ -29737,7 +29740,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "pinboard",
@@ -29948,7 +29951,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-29T10:57:27Z"
+      "pushedAt": "2026-12-30T10:44:19Z"
     },
     {
       "name": "pins",
@@ -33221,7 +33224,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 593,
-      "pushedAt": "2026-12-25T10:46:48Z"
+      "pushedAt": "2026-12-30T06:44:33Z"
     },
     {
       "name": "prompt-lift",
@@ -35320,7 +35323,7 @@
           "redact.isPaused"
         ],
         "errors": [
-          "modules../register.ts: redact: /tmp/mod-PI8vdV/plugins/redact/hooks/register.ts, compiled line 28 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.ts: redact: /tmp/mod-OVKdAv/plugins/redact/hooks/register.ts, compiled line 28 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -35720,7 +35723,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-29T10:57:27Z"
+      "pushedAt": "2026-12-30T10:44:19Z"
     },
     {
       "name": "review-inbox",
@@ -36761,7 +36764,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 12,
-      "pushedAt": "2026-12-23T09:24:59Z"
+      "pushedAt": "2026-12-30T10:01:47Z"
     },
     {
       "name": "sandbox-tuner",
@@ -37342,7 +37345,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "second-wind",
@@ -37680,7 +37683,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "session-band",
@@ -38816,7 +38819,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "session-models",
@@ -39228,7 +39231,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "show-paths",
@@ -39641,7 +39644,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 2,
-      "pushedAt": "2026-12-28T11:37:42Z"
+      "pushedAt": "2026-12-29T11:05:25Z"
     },
     {
       "name": "snake",
@@ -40071,7 +40074,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "spinner-packs",
@@ -40195,7 +40198,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "st-code-display",
@@ -40921,7 +40924,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "style-cop",
@@ -42065,7 +42068,7 @@
           "synaptik.threads"
         ],
         "errors": [
-          "modules../register.tsx: claude-code: /tmp/mod-lgdgaS/hosts/claude-code/hooks/register.tsx, compiled line 803 `on(\"agent.report\", async ($, e, next) => {`: \"agent.report\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: claude-code: /tmp/mod-7xfdGR/hosts/claude-code/hooks/register.tsx, compiled line 803 `on(\"agent.report\", async ($, e, next) => {`: \"agent.report\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep."
@@ -42755,7 +42758,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "tldr",
@@ -42884,7 +42887,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "token-optimizer",
@@ -43013,7 +43016,7 @@
           "token-optimizer.ui"
         ],
         "errors": [
-          "modules.../desktop/token-optimizer-desktop/hooks/register.tsx: mod-BkKv6t: /tmp/mod-BkKv6t/desktop/token-optimizer-desktop/hooks/suggestions.ts, compiled line 53 `on(\"ui.offer\", { kind: \"suggestion\" }, async ($, e, next) => {`: \"ui.offer\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules.../desktop/token-optimizer-desktop/hooks/register.tsx: mod-2fy8gD: /tmp/mod-2fy8gD/desktop/token-optimizer-desktop/hooks/suggestions.ts, compiled line 53 `on(\"ui.offer\", { kind: \"suggestion\" }, async ($, e, next) => {`: \"ui.offer\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -43024,8 +43027,8 @@
       },
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
-      "stars": 3420,
-      "pushedAt": "2026-12-29T06:45:30Z"
+      "stars": 3431,
+      "pushedAt": "2026-12-30T06:45:03Z"
     },
     {
       "name": "token-watch",
@@ -43520,7 +43523,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "topic-guard",
@@ -43836,7 +43839,7 @@
           "tts.speech"
         ],
         "errors": [
-          "modules../register.tsx: mod-7IQNN9: /tmp/mod-7IQNN9/hooks/register.tsx, compiled line 978 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: mod-dNtudH: /tmp/mod-dNtudH/hooks/register.tsx, compiled line 978 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [
           "plugins[0] plugin.json → engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",
@@ -44042,7 +44045,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "turn-stats",
@@ -44150,7 +44153,7 @@
           "turn-stats.lines"
         ],
         "errors": [
-          "modules../register.tsx: turn-stats: /tmp/mod-nIltKM/plugins/turn-stats/hooks/register.tsx, compiled line 31 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+          "modules../register.tsx: turn-stats: /tmp/mod-qA2lCr/plugins/turn-stats/hooks/register.tsx, compiled line 31 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
         ],
         "warnings": [],
         "validatedWith": "2.1.302"
@@ -44448,7 +44451,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-28T10:37:47Z"
+      "pushedAt": "2026-12-29T14:15:29Z"
     },
     {
       "name": "turn-timer",
@@ -46387,7 +46390,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 9,
-      "pushedAt": "2026-12-29T10:57:27Z"
+      "pushedAt": "2026-12-30T10:44:19Z"
     },
     {
       "name": "wirepane",
@@ -47419,7 +47422,7 @@
       "addedAt": "2026-10-27T19:58:54Z",
       "updatedAt": "2026-10-27T19:58:54Z",
       "stars": 8,
-      "pushedAt": "2026-12-28T14:40:30Z"
+      "pushedAt": "2026-12-29T13:55:09Z"
     },
     {
       "name": "brickfall",
@@ -51799,8 +51802,8 @@
       },
       "addedAt": "2026-10-20T18:50:35Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 583,
-      "pushedAt": "2026-12-29T05:48:51Z"
+      "stars": 585,
+      "pushedAt": "2026-12-30T08:03:23Z"
     },
     {
       "name": "glowup",
@@ -53145,7 +53148,7 @@
       },
       "addedAt": "2026-10-20T18:50:35Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 308,
+      "stars": 309,
       "pushedAt": "2026-10-12T10:02:19Z"
     },
     {
@@ -58595,7 +58598,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 1795,
+      "stars": 1798,
       "pushedAt": "2026-11-30T23:58:12Z"
     },
     {
@@ -64468,8 +64471,8 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 9835,
-      "pushedAt": "2026-12-29T03:46:00Z"
+      "stars": 9847,
+      "pushedAt": "2026-12-30T07:46:42Z"
     },
     {
       "name": "focus-timer",
@@ -65220,7 +65223,7 @@
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
       "stars": 226,
-      "pushedAt": "2026-12-16T19:08:27Z"
+      "pushedAt": "2026-12-30T07:06:07Z"
     },
     {
       "name": "mod-store",
@@ -66081,7 +66084,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 5031,
+      "stars": 5032,
       "pushedAt": "2026-12-16T18:30:07Z"
     },
     {
@@ -66871,7 +66874,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 1795,
+      "stars": 1798,
       "pushedAt": "2026-11-30T23:58:12Z"
     },
     {
@@ -68505,7 +68508,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 342,
+      "stars": 343,
       "pushedAt": "2026-12-25T23:03:13Z"
     },
     {
@@ -68924,7 +68927,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 342,
+      "stars": 343,
       "pushedAt": "2026-12-25T23:03:13Z"
     },
     {
@@ -69115,7 +69118,7 @@
       },
       "addedAt": "2026-10-20T15:03:58Z",
       "updatedAt": "2026-10-20T18:50:35Z",
-      "stars": 1795,
+      "stars": 1798,
       "pushedAt": "2026-11-30T23:58:12Z"
     },
     {

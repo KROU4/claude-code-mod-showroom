@@ -16,9 +16,11 @@
     "$.env.get",
     "$.fs.exists",
     "$.fs.read",
+    "$.fs.stat",
     "$.fs.write",
     "$.process.run",
     "$.session.messages",
+    "$.session.version",
     "$.state.get",
     "$.state.set",
     "$.ui.close",
@@ -38,6 +40,7 @@
     }
   ],
   "stateKeys": [
+    "engine.cellPixels",
     "figures.opened",
     "figures.selected"
   ],
