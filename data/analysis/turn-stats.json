@@ -7,7 +7,7 @@
     "turn-stats.lines"
   ],
   "errors": [
-    "modules../register.tsx: turn-stats: /tmp/mod-qA2lCr/plugins/turn-stats/hooks/register.tsx, compiled line 31 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules../register.tsx: turn-stats: /tmp/mod-tmICOq/plugins/turn-stats/hooks/register.tsx, compiled line 31 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
   "warnings": [],
   "validatedWith": "2.1.302"

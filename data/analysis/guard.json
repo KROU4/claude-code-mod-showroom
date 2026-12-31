@@ -8,7 +8,7 @@
     "guard.isPaused"
   ],
   "errors": [
-    "modules../register.ts: guard: /tmp/mod-WGhGAD/plugins/guard/hooks/register.ts, compiled line 84 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules../register.ts: guard: /tmp/mod-vRPzWi/plugins/guard/hooks/register.ts, compiled line 84 `on(\"session.load\", async ($, e, next) => {`: \"session.load\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
   "warnings": [],
   "validatedWith": "2.1.302"
