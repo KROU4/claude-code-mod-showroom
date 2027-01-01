@@ -68,21 +68,45 @@ export const isSafeCandidate = c => SAFE_REPO.test(c?.repo || '') && SAFE_PATH.t
 const clip = (text, n) => (text.length > n ? `${text.slice(0, n - 1)}…` : text)
 const encodePath = path => path.split('/').map(encodeURIComponent).join('/')
 
+const CHECKLIST_INTRO = 'Tick one when you have opened a PR for it or decided to skip it. Nothing here was installed or run.'
+const candidateKey = (repo, path) => `${repo.toLowerCase()}:${path}`
+const candidateLink = (repo, path) =>
+  `[${repo}](https://github.com/${repo}${path ? `/tree/HEAD/${encodePath(path)}` : ''})${path ? ' · `' + path + '`' : ''}`
+
+/** Read checkbox state only from the generated checklist block, never from arbitrary issue text. */
+function checkedCandidates(body) {
+  const keys = new Set()
+  const [, introGap, intro, listGap, ...rows] = (body ?? '').split(/\r?\n/)
+  if (introGap !== '' || intro !== CHECKLIST_INTRO || listGap !== '') return keys
+  for (const row of rows) {
+    const match = /^- \[([ xX])\] \[([^\]]+)\]\([^)]*\)(?: · `([^`]+)`)?/.exec(row)
+    if (!match) break
+    const [prefix, state, repo, path = ''] = match
+    if (!isSafeCandidate({ repo, path }) || prefix.slice(6) !== candidateLink(repo, path)) break
+    const suffix = row.slice(prefix.length)
+    if (suffix && !suffix.startsWith(' · ★') && !suffix.startsWith(' — ')) break
+    if (state !== ' ') keys.add(candidateKey(repo, path))
+  }
+  return keys
+}
+
 /** The checklist body. Repo descriptions are untrusted: escaped and clipped; odd names are left out. */
-export function renderChecklist(candidates, { date = new Date().toISOString().slice(0, 10), scanned = 0 } = {}) {
+export function renderChecklist(candidates, { date = new Date().toISOString().slice(0, 10), scanned = 0, previousBody } = {}) {
+  const checked = checkedCandidates(previousBody)
   const lines = [
     `Mods on GitHub that the catalog does not list yet (topics ${TOPICS.map(t => `\`${t}\``).join(', ')}; a \`hooks/hooks.json\` with \`modules\`). Scanned ${scanned} repositories on ${date}.`,
     '',
-    'Tick one when you have opened a PR for it or decided to skip it. Nothing here was installed or run.',
+    CHECKLIST_INTRO,
     '',
   ]
   const shown = candidates.filter(isSafeCandidate)
   if (!shown.length) lines.push('Nothing new this week.')
   for (const c of shown) {
-    const where = c.path ? ` · \`${c.path}\`` : ''
+    const path = c.path ?? ''
+    const state = checked.has(candidateKey(c.repo, path)) ? 'x' : ' '
     const stars = typeof c.stars === 'number' ? ` · ★${c.stars}` : ''
     const about = c.description ? ` — ${mdEscape(clip(c.description, 140))}` : ''
-    lines.push(`- [ ] [${c.repo}](https://github.com/${c.repo}${c.path ? `/tree/HEAD/${encodePath(c.path)}` : ''})${where}${stars}${about}`)
+    lines.push(`- [${state}] ${candidateLink(c.repo, path)}${stars}${about}`)
   }
   return clip(lines.join('\n'), 60_000)
 }
@@ -108,11 +132,12 @@ export async function ensureLabels(repo, labels = REPO_LABELS) {
   return created
 }
 
-async function upsertIssue(repo, body) {
+export async function upsertIssue(repo, candidates, options) {
   const newLabels = await ensureLabels(repo)
   if (newLabels.length) console.log(`created labels: ${newLabels.join(', ')}`)
   const open = await ghPaginate(`/repos/${repo}/issues?state=open&labels=${DISCOVERY_LABEL}`, { maxPages: 3 })
   const mine = open.find(i => !i.pull_request && i.title === DISCOVERY_ISSUE_TITLE && BOT_LOGINS.includes(i.user?.login))
+  const body = renderChecklist(candidates, { ...options, previousBody: mine?.body })
   if (mine) {
     await gh(`/repos/${repo}/issues/${mine.number}`, { method: 'PATCH', body: { body } })
     return mine.number
@@ -149,11 +174,12 @@ async function main() {
       console.error(`! ${r.full_name}: ${err.message}`)
     }
   }
-  const body = renderChecklist(candidates, { scanned: sorted.length })
+  const options = { scanned: sorted.length }
+  const body = renderChecklist(candidates, options)
   console.log(body)
   if (args.issue === 'true') {
     const repo = process.env.GITHUB_REPOSITORY || REPO_SLUG
-    const number = await upsertIssue(repo, body)
+    const number = await upsertIssue(repo, candidates, options)
     console.error(`issue #${number} updated with ${candidates.length} candidates`)
   }
 }

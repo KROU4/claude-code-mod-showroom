@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { modFoldersInTree, hasModules, knownSources, isCatalogued, isSafeCandidate, renderChecklist, TOPICS } from './discover.mjs'
+import { modFoldersInTree, hasModules, knownSources, isCatalogued, isSafeCandidate, renderChecklist, upsertIssue, TOPICS } from './discover.mjs'
 
 test('mod folders come from hooks/hooks.json blobs, not node_modules', () => {
   const tree = [
@@ -82,4 +82,65 @@ test('the checklist escapes repository descriptions', () => {
   assert.match(md, /- \[ \] \[bob\/pane\]\(https:\/\/github\.com\/bob\/pane\) · ★0$/m)
   assert.match(renderChecklist([], { date: 'd' }), /Nothing new this week/)
   assert.deepEqual(TOPICS, ['claude-code-mod', 'claude-code-mods', 'claude-mod'])
+})
+
+test('refresh retains checks by repository and exact folder', () => {
+  const a = { repo: 'Alice/Band', path: 'mods/A', stars: 2, description: 'Old' }
+  const b = { ...a, path: 'mods/a' }
+  const removed = { ...a, path: 'removed' }
+  const previousBody = renderChecklist([a, b, removed])
+    .replace('- [ ] [Alice/Band](https://github.com/Alice/Band/tree/HEAD/mods/A)', '- [X] [Alice/Band](https://github.com/Alice/Band/tree/HEAD/mods/A)')
+    .replace('- [ ] [Alice/Band](https://github.com/Alice/Band/tree/HEAD/removed)', '- [x] [Alice/Band](https://github.com/Alice/Band/tree/HEAD/removed)')
+  const md = renderChecklist([b, { ...a, repo: 'alice/band', stars: 11, description: 'New' }, { ...a, path: '' }], { previousBody })
+  assert.match(md, /^- \[x\] \[alice\/band\].*\/mods\/A\).*★11 — New$/m)
+  assert.match(md, /^- \[ \] \[Alice\/Band\].*\/mods\/a\)/m)
+  assert.match(md, /^- \[ \] \[Alice\/Band\]\(https:\/\/github\.com\/Alice\/Band\)/m)
+  assert.equal((md.match(/^- \[x\]/gm) ?? []).length, 1)
+  assert.doesNotMatch(md, /removed/)
+})
+
+test('ignores a lookalike row outside the generated block or with a different link', () => {
+  const c = { repo: 'alice/band', path: 'mods/A' }
+  const body = renderChecklist([c])
+  const [header, checkbox] = body.split(/\n(?=- \[ \])/)
+  const checked = checkbox.replace('[ ]', '[x]')
+  for (const previousBody of [
+    `${header}\nUnrelated notes:\n\`\`\`md\n${checked}\n\`\`\``,
+    `${header}\n${checked.replace('github.com', 'example.com')}`,
+    `${header}\n${checked.replace('/tree/HEAD/mods/A', '/tree/HEAD/mods/B')}`,
+  ]) {
+    assert.equal(renderChecklist([c], { previousBody }), body)
+  }
+})
+
+test('upsert reads the bot issue and preserves checks without copying a human issue', async t => {
+  const repo = 'owner/showroom'
+  const c = { repo: 'alice/band', path: '' }
+  const checked = renderChecklist([c]).replace('[ ]', '[x]')
+  const human = { number: 10, title: 'Mods found this week', user: { login: 'someone' }, body: checked }
+  const bot = { ...human, number: 25, user: { login: 'github-actions[bot]' } }
+  let issues = [human, bot]
+  const writes = []
+  t.mock.method(globalThis, 'fetch', async (url, opts) => {
+    const { pathname, searchParams } = new URL(url)
+    assert.equal(new URL(url).origin, 'https://api.github.com')
+    const base = `/repos/${repo}`
+    if (pathname.startsWith(`${base}/labels/`) && opts.method === 'GET') return Response.json({})
+    if (pathname === `${base}/issues` && opts.method === 'GET') {
+      assert.equal(searchParams.get('labels'), 'discovery')
+      return Response.json(issues)
+    }
+    assert.ok(pathname === `${base}/issues/25` || pathname === `${base}/issues`, pathname)
+    writes.push({ method: opts.method, pathname, ...JSON.parse(opts.body) })
+    return Response.json({ number: 26 })
+  })
+  assert.equal(await upsertIssue(repo, [c]), 25)
+  issues = [human]
+  assert.equal(await upsertIssue(repo, [c]), 26)
+  assert.deepEqual(writes.map(({ method, pathname }) => [method, pathname]), [
+    ['PATCH', `/repos/${repo}/issues/25`],
+    ['POST', `/repos/${repo}/issues`],
+  ])
+  assert.match(writes[0].body, /^- \[x\]/m)
+  assert.match(writes[1].body, /^- \[ \]/m)
 })
