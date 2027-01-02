@@ -280,7 +280,7 @@ claude plugin install turn-meter --marketplace KROU4/claude-code-mod-showroom
   ```
 
   </details>
-- **[Show Your Work](https://krou4.github.io/claude-code-mod-showroom/#/mod/show-your-work)** — Claude показывает скриншоты и записи Playwright прямо в чате: до и после, с проверками QA. <sub>рисует: строки инструментов, инструмент для Claude, слеш-команда, панель, строка статуса, всплывающее уведомление · автор @iamumeransari · внешний</sub>
+- **[Show Your Work](https://krou4.github.io/claude-code-mod-showroom/#/mod/show-your-work)** — Claude показывает скриншоты и записи Playwright прямо в чате: до и после, с проверками QA. <sub>рисует: строки инструментов, инструмент для Claude, слеш-команда, панель · автор @iamumeransari · внешний</sub>
   <details><summary>Установка (из маркетплейса автора)</summary>
 
   ```text

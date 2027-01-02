@@ -1,78 +1,15 @@
 {
-  "ok": true,
-  "hooks": [
-    "session.start",
-    "session.compact",
-    "session.end",
-    "prompt.submit",
-    "command.run{command=img}",
-    "command.run{command=page}",
-    "command.run{command=audio}",
-    "command.run{command=doc}",
-    "tool.call{tool=/\"^mcp__show-your-work__show_(image|video|html|audio|document)$\"/}",
-    "ui.render{component=ToolUse}",
-    "ui.render{component=ToolResult}",
-    "ui.render{component=Pane, requestId=show-your-work}",
-    "command.run{command=show-your-work}",
-    "ui.render{component=Pane, requestId=show-your-work-update}",
-    "ui.render{component=Pane, requestId=show-your-work-welcome}",
-    "ui.render{component=CommandOutput}"
-  ],
-  "calls": [
-    "$.clock.every",
-    "$.clock.now",
-    "$.clock.sleep",
-    "$.command.register",
-    "$.command.run",
-    "$.env.get",
-    "$.fs.list",
-    "$.fs.read",
-    "$.fs.stat",
-    "$.fs.write",
-    "$.http.fetch",
-    "$.process.run",
-    "$.process.spawn",
-    "$.session.cwd",
-    "$.session.id",
-    "$.session.version",
-    "$.state.get",
-    "$.state.set",
-    "$.store.get",
-    "$.store.set",
-    "$.tool.register",
-    "$.ui.blit",
-    "$.ui.close",
-    "$.ui.copy",
-    "$.ui.invalidate",
-    "$.ui.open",
-    "$.ui.panes",
-    "$.ui.resolve",
-    "$.ui.status",
-    "$.ui.toast"
-  ],
-  "gating": [
-    {
-      "hook": "session.compact",
-      "hasCatch": false
-    },
-    {
-      "hook": "prompt.submit",
-      "hasCatch": false
-    },
-    {
-      "hook": "command.run{command=doc}",
-      "hasCatch": false
-    },
-    {
-      "hook": "tool.call{tool=/\"^mcp__show-your-work__show_(image|video|html|audio|document)$\"/}",
-      "hasCatch": true
-    }
-  ],
+  "ok": false,
+  "hooks": [],
+  "calls": [],
+  "gating": [],
   "stateKeys": [
     "show-your-work.current",
     "show-your-work.welcome"
   ],
-  "errors": [],
+  "errors": [
+    "modules../bundle.tsx: mod-Mka3xr: /tmp/mod-Mka3xr/hooks/bundle.tsx, compiled line 5607 `on(\"tool.run\", { tool: [`: \"tool.run\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+  ],
   "warnings": [],
   "validatedWith": "2.1.302"
 }
