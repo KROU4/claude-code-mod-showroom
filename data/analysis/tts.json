@@ -14,7 +14,7 @@
     "tts.speech"
   ],
   "errors": [
-    "modules../register.tsx: mod-MpmkVb: /tmp/mod-MpmkVb/hooks/register.tsx, compiled line 1234 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
+    "modules../register.tsx: mod-j4lDVP: /tmp/mod-j4lDVP/hooks/register.tsx, compiled line 1234 `on(\"ui.key\", { component: \"Prompt\", key: \"escape\" }, ($, e, next) => {`: \"ui.key\" is not an event; $ is always spelled $.noun.event(...) at the call site, on is always on(\"<event>\", hook), and next.to always next.to(e, \"<tier>\")"
   ],
   "warnings": [
     "plugins[0] plugin.json → engines: Unknown field 'engines' (commonly seen in a VS Code/Cursor extension manifest). Claude Code ignores unrecognized fields at load time, so it's safe to keep.",

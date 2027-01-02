@@ -280,7 +280,7 @@ Categories: [Interface](#interface) · [Insights](#insights) · [Safety](#safety
   ```
 
   </details>
-- **[Show Your Work](https://krou4.github.io/claude-code-mod-showroom/#/mod/show-your-work)** — Claude shows screenshots and Playwright recordings inline in the chat, with before/after and QA. <sub>draws: tool rows, tool for Claude, slash command, pane, status line, toast · by @iamumeransari · external</sub>
+- **[Show Your Work](https://krou4.github.io/claude-code-mod-showroom/#/mod/show-your-work)** — Claude shows screenshots and Playwright recordings inline in the chat, with before/after and QA. <sub>draws: tool rows, tool for Claude, slash command, pane · by @iamumeransari · external</sub>
   <details><summary>Install (from the author’s marketplace)</summary>
 
   ```text
